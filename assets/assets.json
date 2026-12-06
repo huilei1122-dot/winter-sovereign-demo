@@ -1,0 +1,27 @@
+{
+  "images": [
+    "battle_snowfield_bg.jpg",
+    "camp_furnace_bg.jpg",
+    "carmen_portrait.jpg",
+    "chloe_portrait.jpg",
+    "enemy_boss_krieg.jpg",
+    "enemy_raider.jpg",
+    "enemy_sniper.jpg",
+    "evelyn_portrait.jpg",
+    "frost_world_4x_map.jpg",
+    "hannah_portrait.jpg",
+    "helena_portrait.jpg",
+    "luna_portrait.jpg",
+    "mia_portrait.jpg",
+    "node_bunker.jpg",
+    "node_citadel.jpg",
+    "node_depot.jpg",
+    "node_mine.jpg",
+    "node_relay.jpg",
+    "victoria_portrait.jpg",
+    "vivian_portrait.jpg"
+  ],
+  "videos": [
+    "bond_evelyn.mp4"
+  ]
+}

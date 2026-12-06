@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>凛冬霸主 | WINTER SOVEREIGN</title>
+  <link rel="stylesheet" href="./css/main.css" />
+  <link rel="stylesheet" href="./css/modals.css" />
+  <link rel="stylesheet" href="./css/cinematic.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- Atmospheric Title Splash -->
+    <section id="splash-screen" class="splash-overlay">
+      <div class="splash-bg"></div>
+      <div class="splash-vignette"></div>
+      <div class="splash-content">
+        <div class="splash-badge" data-i18n="splash_badge">极寒求生策略 · 剧情与商业化演示版</div>
+        <h1 class="splash-title">
+          <span class="title-main" data-i18n="splash_title_main">凛冬霸主</span>
+          <span class="title-sub" data-i18n="splash_title_sub">极寒末日 · 生存策略与短剧交互演示</span>
+        </h1>
+        <p class="splash-desc" data-i18n="splash_desc">
+          零下五十度的暴风雪席卷世界。守住最后一座熔炉，招兵买马、结盟反攻，把当初看不起你的对手踩在脚下，让雪原上最耀眼的她们全数归心。
+        </p>
+
+        <div class="splash-controls">
+          <div class="lang-toggle-group">
+            <button class="lang-pill" data-lang="en">ENGLISH</button>
+            <button class="lang-pill active" data-lang="zh">简体中文</button>
+          </div>
+          <button id="btn-enter-game" class="btn-primary-hero">
+            <span data-i18n="splash_enter">重燃炉火 · 进入营地</span>
+            <span class="btn-arrow">→</span>
+          </button>
+        </div>
+
+        <div class="splash-hints">
+          <span data-i18n="splash_hint_1">🔥 熔炉求生与主城基建</span>
+          <span data-i18n="splash_hint_2">🗺️ 冰原探索与联盟集结</span>
+          <span data-i18n="splash_hint_3">🕯️ 私室红颜互动升温</span>
+          <span data-i18n="splash_hint_4">⚡ 终结技与短剧沉浸演出</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Top Command HUD -->
+    <header id="top-hud" class="top-hud">
+      <div class="hud-left">
+        <div class="brand-chip">
+          <span class="brand-dot"></span>
+          <span data-i18n="game_short_title">凛冬霸主</span>
+        </div>
+
+        <button id="commander-widget" class="hud-stat-pill commander-pill" type="button">
+          <span class="stat-icon">🎖️</span>
+          <div class="stat-meta">
+            <span id="hud-cmd-lv" class="stat-val">指挥官 Lv.1</span>
+            <div class="cmd-exp-track"><div id="hud-cmd-exp" class="cmd-exp-fill" style="width: 35%"></div></div>
+          </div>
+        </button>
+
+        <button id="vip-widget" class="hud-stat-pill vip-pill" type="button">
+          <span class="stat-icon">👑</span>
+          <div class="stat-meta">
+            <span id="hud-vip-val" class="stat-val">VIP 0</span>
+            <span id="hud-vip-rmb" class="stat-sub">¥0</span>
+          </div>
+        </button>
+
+        <div id="temp-widget" class="hud-stat-pill temp-pill">
+          <span class="stat-icon">🌡️</span>
+          <div class="stat-meta">
+            <span id="hud-temp-val" class="stat-val">-38°C</span>
+            <span id="hud-temp-status" class="stat-sub">暴雪警报</span>
+          </div>
+        </div>
+
+        <div class="hud-stat-pill">
+          <span class="stat-icon">⚔️</span>
+          <div class="stat-meta">
+            <span id="hud-power-val" class="stat-val">1,450</span>
+            <span class="stat-sub" data-i18n="hud_power">总战力</span>
+          </div>
+        </div>
+
+        <div class="hud-stat-pill">
+          <span class="stat-icon">👥</span>
+          <div class="stat-meta">
+            <span id="hud-pop-val" class="stat-val">6 / 14</span>
+            <span class="stat-sub" data-i18n="hud_workers">幸存者</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hud-resources" id="hud-resources"></div>
+
+      <div class="hud-right">
+        <button id="btn-lang-toggle" class="hud-btn">中文 / EN</button>
+        <button id="btn-audio-toggle" class="hud-btn">🔊</button>
+        <button id="btn-director-studio" class="hud-btn hud-btn-director">
+          <span>🎬</span>
+          <span data-i18n="btn_director">导演台</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Outpost Viewport -->
+    <main id="camp-viewport" class="camp-viewport">
+      <canvas id="camp-canvas"></canvas>
+      <div id="frost-vignette" class="frost-vignette"></div>
+      <div id="camp-buildings-layer" class="camp-buildings-layer"></div>
+      <div id="camp-fx-layer" class="camp-fx-layer"></div>
+
+      <!-- Left Chapter Quest Card -->
+      <aside id="quest-card" class="quest-card">
+        <div class="quest-header">
+          <span class="quest-chapter-tag" id="quest-chapter-tag">第一章</span>
+          <span class="quest-reward-chip" id="quest-reward-chip"></span>
+        </div>
+        <h3 class="quest-title" id="quest-title"></h3>
+        <p class="quest-desc" id="quest-desc"></p>
+        <div class="quest-progress-row">
+          <div class="quest-progress-bar">
+            <div id="quest-progress-fill" class="quest-progress-fill" style="width: 0%"></div>
+          </div>
+          <span id="quest-progress-text" class="quest-progress-text">0 / 1</span>
+        </div>
+        <div class="quest-actions">
+          <button id="btn-quest-go" class="btn-quest-go" data-i18n="quest_go">前往</button>
+          <button id="btn-quest-claim" class="btn-quest-claim hidden" data-i18n="quest_claim">领取奖励</button>
+          <button id="btn-open-quest-center" class="btn-quest-center" data-i18n="quest_all_btn">任务中心</button>
+        </div>
+      </aside>
+
+      <div id="status-banner-pill" class="status-banner-pill"></div>
+      <div id="sovereign-parade-bar" class="sovereign-parade-bar hidden"></div>
+
+      <button id="btn-collect-all" class="btn-collect-all hidden">
+        <span>📦</span>
+        <span data-i18n="collect_all">一键收资源</span>
+      </button>
+
+      <!-- Right Slide-in Building Inspector Drawer -->
+      <aside id="building-drawer" class="building-drawer hidden">
+        <div class="drawer-header">
+          <div>
+            <span id="drawer-tag" class="drawer-tag"></span>
+            <h2 id="drawer-title" class="drawer-title"></h2>
+          </div>
+          <button id="btn-close-drawer" class="icon-close-btn">✕</button>
+        </div>
+        <div id="drawer-body" class="drawer-body"></div>
+      </aside>
+    </main>
+
+    <!-- Bottom Command Dock (Pure Player-Facing Labels) -->
+    <nav id="bottom-dock" class="bottom-dock">
+      <button class="dock-btn active" data-tab="camp">
+        <span class="dock-icon">🔥</span>
+        <span class="dock-label" data-i18n="nav_camp">主城</span>
+      </button>
+      <button class="dock-btn dock-btn-world" data-tab="world">
+        <span class="dock-icon">🗺️</span>
+        <span class="dock-label" data-i18n="nav_world">大地图</span>
+      </button>
+      <button class="dock-btn" data-tab="heroes">
+        <span class="dock-icon">🛡️</span>
+        <span class="dock-label" data-i18n="nav_heroes">英雄</span>
+      </button>
+      <button class="dock-btn" data-tab="battle">
+        <span class="dock-icon">⚔️</span>
+        <span class="dock-label" data-i18n="nav_battle">出征</span>
+      </button>
+      <button class="dock-btn" data-tab="theater">
+        <span class="dock-icon">🎬</span>
+        <span class="dock-label" data-i18n="nav_theater">剧情</span>
+      </button>
+      <button class="dock-btn" data-tab="recruit">
+        <span class="dock-icon">📡</span>
+        <span class="dock-label" data-i18n="nav_recruit">招募</span>
+      </button>
+      <button class="dock-btn" data-tab="quests">
+        <span class="dock-icon">📋</span>
+        <span class="dock-label" data-i18n="nav_quests">任务</span>
+      </button>
+      <button class="dock-btn dock-btn-vip" data-tab="commerce">
+        <span class="dock-icon">👑</span>
+        <span class="dock-label" data-i18n="nav_commerce">领主特权</span>
+      </button>
+    </nav>
+
+    <div id="toast-container" class="toast-container"></div>
+
+    <div id="modal-backdrop" class="modal-backdrop hidden">
+      <div id="modal-container" class="modal-container"></div>
+    </div>
+
+    <div id="drama-overlay" class="cinematic-overlay hidden"></div>
+    <div id="skill-cg-overlay" class="cinematic-overlay hidden"></div>
+    <div id="combat-cutin-banner" class="combat-cutin-banner hidden"></div>
+  </div>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

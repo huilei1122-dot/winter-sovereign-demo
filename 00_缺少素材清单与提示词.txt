@@ -1,0 +1,165 @@
+================================================================================
+《霜线：零度时刻（FROSTLINE: ZERO HOUR）》美术素材盘点与缺少清单
+对照目录：/Users/mac/Desktop/求职面试准备库/字节跳动_游戏AI视频编导-A1/图片资料
+游戏目录：/Users/mac/.gemini/antigravity/scratch/whiteout-slg-demo
+================================================================================
+
+【重要说明】
+1. 本次仅做素材盘点，尚未修改任何游戏代码或替换图片。
+2. 你在即梦生成的新图片直接丢进【图片资料】文件夹即可，无需自己手动改名或转 JPG，
+   等全部生完跟我说“开始替换”，我再统一转换格式、按规范命名导入游戏并接入战场敌军与 CG。
+3. 风格硬性统一要求：
+   欧美写实 35mm 电影胶片质感、伦勃朗明暗光影、末日极寒废土（冷蓝风雪 vs 暖琥珀炉火/护盾）、
+   角色成熟有魅力但符合主流商店合规尺度、画面内绝对不要出现文字/水印/UI 图标。
+
+================================================================================
+一、游戏内已有素材（无需重复生成，共 4 张）
+================================================================================
+1. camp_furnace_bg.jpg        (16:9)  主城核心熔炉全景图 —— 已实装
+2. elena_portrait.jpg         (3:4)   艾琳娜·万斯（SSR 坚盾前锋）立绘 —— 已实装
+3. victoria_portrait.jpg      (3:4)   维多利亚·阿什克罗夫特（SSR 战术控制）立绘 —— 已实装
+4. seraphina_portrait.jpg     (3:4)   塞拉菲娜·科瓦奇（SSR 暗影突袭）立绘 —— 已实装
+
+================================================================================
+二、【图片资料】已生成且验收通过，可直接使用的素材（共 8 张）
+================================================================================
+注：以下 8 张画面质感、视角、构图比例均已达标，届时由我自动重命名并导入项目即可：
+
+1. jimeng-2026-12-04-3263-...png  -->  frost_world_4x_map.jpg   (16:9 极寒世界大地图底图)
+2. jimeng-2026-12-04-9514-...png  -->  battle_snowfield_bg.jpg  (16:9 策略出征雪地战场背景)
+3. jimeng-2026-12-04-2063-...png  -->  node_bunker.jpg          (1:1  冰封旧雷达地堡缩略图)
+4. jimeng-2026-12-04-2121-...png  -->  node_mine.jpg            (1:1  冰川富煤钢矿脉缩略图)
+5. jimeng-2026-12-04-6279-...png  -->  node_relay.jpg           (1:1  北境热能中继站缩略图)
+6. jimeng-2026-12-04-3198-...png  -->  node_depot.jpg           (1:1  暴雪掠夺者堡垒缩略图)
+7. jimeng-2026-12-04-7463-...png  -->  node_citadel.jpg         (1:1  太阳城极地王庭缩略图)
+8. jimeng-2026-12-04-8591-...png  -->  enemy_boss_krieg.jpg     (3:4  暴雪军阀·克里格 Boss 立绘)
+
+================================================================================
+三、急需补充 / 建议按 16:9 重生的核心素材（共 3 张）
+================================================================================
+
+--------------------------------------------------------------------------------
+[必须补齐 1] 克莱尔·默瑟（SR 战地狙击手）角色立绘  [当前完全缺失]
+--------------------------------------------------------------------------------
+- 目标文件名：claire_portrait.jpg
+- 即梦画幅比例：3:4 竖版（建议分辨率 900×1200 或相近 3:4）
+- 游戏内用途：英雄招募 / 战友名录 / 策略出征阵容卡 / 战斗卡牌（目前暂借维多利亚头像代替）
+- 提示词（EN - 推荐直接复制）：
+Photorealistic 35mm cinema still 3:4 vertical portrait of Claire Mercer, mid-20s Western sharpshooter woman, auburn ponytail with loose windblown strands, sharp steel-blue eyes, wearing an open fitted shearling aviator leather jacket over a thermal tactical turtleneck and heavy wool scarf, snow-dusted sniper rifle slung over shoulder, warm golden furnace firelight on one side of her face vs cold arctic twilight blizzard on the other, shallow depth of field, zero text, zero UI.
+- 提示词（中文 - 即梦备用）：
+3:4 竖版写实 35mm 电影剧照人像，克莱尔·默瑟，25岁左右欧美女性战地狙击手，赤褐色高马尾带被风吹散的碎发，锐利钢蓝色双眸，身穿修身剪裁羊羔毛飞行员皮夹克内搭保暖高领战术打底衫与厚羊毛围巾，肩背落满雪花的狙击步枪，一侧脸庞被营地熔炉暖金火光照亮、另一侧处于极地黄昏暴风雪冷光中，电影浅景深，无任何文字与水印。
+
+--------------------------------------------------------------------------------
+[强烈建议 16:9 重生 2] 艾琳娜 Ep.1 安全屋互动短剧剧照  [当前误生为 3:4 竖版]
+--------------------------------------------------------------------------------
+- 说明：你已生成的 jimeng-2026-12-04-7641 光影和情绪非常好，但它是 3:4 竖版。
+  游戏里的短剧播放器是 16:9 横屏，若硬塞 3:4 竖图会导致头顶或手持狗牌被严重裁切，
+  且下方 25% 无法干净留给字幕。请在即梦把画幅按钮切到【16:9】重新生成一张横图：
+- 目标文件名：elena_drama_safehouse.jpg
+- 即梦画幅比例：16:9 横版（建议 1920×1080）
+- 游戏内用途：第 1 幕《安全屋的体温》30 秒互动短剧核心画面 & 剧场封面
+- 提示词（EN - 推荐直接复制）：
+Widescreen 16:9 cinematic 35mm film still inside a dark frozen reinforced concrete bunker at night, blizzard frost and shattered ice on a cracked window on the right side. Elena Vance, early 30s Western veteran blonde commander in dark military winter parka, framed in the upper-middle zone (Y 18% to 65%) looking intently toward camera while holding a worn metallic dog tag between her fingerless-gloved fingers near her collarbone, subtle amber lantern rim light, bottom 25% of the frame kept in deep clean dark shadow for subtitles, zero text, zero UI.
+- 提示词（中文 - 即梦备用）：
+16:9 横屏电影 35mm 剧照，夜晚昏暗冰冷的钢筋混凝土地堡安全屋内，右侧是布满冰霜与裂纹的玻璃窗、窗外是暴风雪。画面中上区域（避开底部 25%）是一位 30 岁出头的欧美金发女指挥官艾琳娜，身穿深色军用冬季派克外套，眼神克制而深情地望向镜头，露指战术手套轻握一枚磨损的金属狗牌举在锁骨前，侧方有微弱暖琥珀煤油灯轮廓光，画面底部 25% 保持干净深暗阴影以预留台词字幕安全区，无任何文字与水印。
+
+--------------------------------------------------------------------------------
+[强烈建议 16:9 重生 3] 艾琳娜终结技《誓约壁垒》横版技能 CG  [当前误生为 3:4 竖版]
+--------------------------------------------------------------------------------
+- 说明：你已生成的 jimeng-2026-12-04-9532 动作和金色蜂窝护盾极其炸裂！但它是 3:4 竖版，
+  放进横版战斗切入条（Combat Cut-in Banner）和 16:9 技能鉴赏全屏预览会被严重上下裁切。
+  请在即梦切到【16:9】重出横版构图：
+- 目标文件名：elena_skill_cg.jpg
+- 即梦画幅比例：16:9 横版（建议 1920×1080）
+- 游戏内用途：战斗中终结技触发的横幅特写切入 & 《终结技预览》全屏鉴赏图
+- 提示词（EN - 推荐直接复制）：
+Widescreen 16:9 low-angle AAA action keyframe of Elena Vance (early 30s Western blonde female commander in fur-trimmed dark winter armor) kneeling dynamically on snowy ground at arctic night, slamming a heavy glowing kinetic shield pylon into the frozen earth, erupting a monumental translucent amber-gold hexagonal honeycomb energy dome that deflects incoming crimson enemy gunfire tracers and sparks, flying snow particles, dramatic wide horizontal composition, zero text, zero UI.
+- 提示词（中文 - 即梦备用）：
+16:9 横屏低角度 3A 动作游戏关键帧原画：极夜暴雪雪地中，欧美金发女指挥官艾琳娜（身穿带毛领的深色冬季战术甲）单膝跪地奋力将一根发光重型动能护盾塔柱砸入冻土，瞬间爆发出一面巨大的半透明琥珀金色六边形蜂窝能量穹顶，正面弹开袭来的猩红敌军弹道曳光与火花，雪花飞溅，宏大横向电影构图，无任何文字与 UI。
+
+================================================================================
+四、进阶打磨可选素材（非必需，但补齐后战斗和剧场无任何降级复用，共 7 张图 + 2 段视频）
+================================================================================
+
+--------------------------------------------------------------------------------
+[可选 A] 敌军【白霜掠夺军】常规兵种立绘（2 张，3:4 竖版，建议 900×1200）
+--------------------------------------------------------------------------------
+注：补齐这 2 张后，关卡 1–4 的所有小兵和精英怪也将告别代码绘制卡片，全员使用高清 AI 写实卡牌。
+
+A1. enemy_raider.jpg  —— 白霜掠夺军·重装突击兵（冰原狂徒 / 重装掠夺者 / 重甲破城兵 / 暴君近卫通用）
+- 即梦画幅比例：3:4 竖版
+- 提示词（EN）：
+Photorealistic 35mm cinema 3:4 portrait of a Frostbite Raider heavy arctic shock trooper, bulky weathered steel shoulder armor welded onto a torn fur-lined winter trench coat, dark ballistic breather mask with glowing faint crimson tactical visor slit, frost-crusted assault shield and heavy shotgun, cold blizzard smoke background, menacing silhouette, zero text.
+- 提示词（中文）：
+3:4 竖版 35mm 写实电影人像，极寒废土【白霜掠夺军】重装突击兵，破旧带毛领冬季军大衣外焊接着厚重锈迹钢甲护肩，佩戴深色防寒呼吸面罩与泛着微弱红光的战术护目镜缝隙，手持结霜防暴盾牌与重型霰弹枪，背景是暴风雪硝烟，压迫感十足，无文字。
+
+A2. enemy_sniper.jpg  —— 白霜掠夺军·极地狙击斥候（雪地斥候 / 劫掠枪手 / 暴雪狙击手通用）
+- 即梦画幅比例：3:4 竖版
+- 提示词（EN）：
+Photorealistic 35mm cinema 3:4 portrait of a Frostbite Raider arctic sniper scout, snow-camo tattered hood and scarf, single glowing red optic monocle visor, frost-covered scoped bolt-action rifle held at ready, icy wind and blowing snow, gritty dark survival tone, zero text.
+- 提示词（中文）：
+3:4 竖版 35mm 写实电影人像，极寒废土【白霜掠夺军】极地狙击斥候，身披雪地迷彩破旧兜帽披风与围巾，单眼佩戴发红光的战术狙击目镜，手持覆满寒霜的狙击步枪戒备瞄准，寒风吹雪，冷峻写实求生氛围，无文字。
+
+--------------------------------------------------------------------------------
+[可选 B] 其余三位女战友专属 16:9 终结技横图（3 张，16:9 横版，建议 1920×1080）
+--------------------------------------------------------------------------------
+注：当前维多利亚、塞拉菲娜、克莱尔在《终结技预览》和战斗切入时暂复用 3:4 竖版头像；补齐后每位角色都有专属 16:9 高燃动作横图。
+
+B1. victoria_skill_cg.jpg  —— 维多利亚《零度演算》终结技 CG
+- 即梦画幅比例：16:9 横版
+- 提示词（EN）：
+Widescreen 16:9 AAA tactical cinema still of Victoria Ashcroft, sharp-featured late-20s Western brunette strategist woman in tailored fur-trimmed navy command greatcoat, standing coolly amidst arctic blizzard while deploying floating cyan holographic tactical targeting grids and calling down blinding blue-white orbital thermobaric artillery beams onto enemy snowfield positions in the background, dramatic cold blue vs orange explosion contrast, zero text.
+- 提示词（中文）：
+16:9 横屏 3A 战术电影原画，维多利亚·阿什克罗夫特（20 多岁末冷艳欧美黑棕发女参谋，身穿修身海军蓝毛领指挥官大衣），冷静矗立在极地风雪中抬手展开悬浮冰蓝全息战术坐标网格，远方雪地敌阵被刺眼的蓝白热压炮击光束轰炸掀起橙红火浪，极寒蓝与爆燃橙强烈对比，无文字。
+
+B2. seraphina_skill_cg.jpg —— 塞拉菲娜《绯红蚀杀》终结技 CG
+- 即梦画幅比例：16:9 横版
+- 提示词（EN）：
+Widescreen 16:9 AAA action cinema still of Seraphina Kovac, fierce Eastern European silver-haired assassin woman in sleek obsidian-black winter tactical leather suit, mid-air lunge across a snowy outpost flashing twin glowing crimson-edged cryo-blades leaving sharp red motion-blur arcs through falling snow, dark icy midnight atmosphere, zero text.
+- 提示词（中文）：
+16:9 横屏 3A 动作电影原画，塞拉菲娜·科瓦奇（东欧银发冷艳女刺客，身穿利落黑曜石冬季战术紧身皮装），在暴雪前哨战夜空中腾空突进，双持闪烁绯红冷冽刃光的双刀划出凌厉红色斩击残影，雪粒震散，暗夜高对比动作构图，无文字。
+
+B3. claire_skill_cg.jpg    —— 克莱尔《零度穿甲狙》终结技 CG
+- 即梦画幅比例：16:9 横版
+- 提示词（EN）：
+Widescreen 16:9 AAA sniper action still of Claire Mercer, mid-20s auburn-ponytail sharpshooter woman in shearling flight jacket lying prone on an icy ridge at twilight, firing an anti-materiel sniper rifle that sends a supersonic pale-blue shockwave trail and bright amber muzzle flash piercing through swirling blizzard mist, spent brass casing flying in foreground, zero text.
+- 提示词（中文）：
+16:9 横屏 3A 狙击动作原画，克莱尔·默瑟（赤褐马尾欧美年轻女狙击手，身穿羊羔毛飞行员夹克），黄昏时分俯卧在冰脊高处扣动重型反器材狙击枪扳机，枪口喷出耀眼琥珀火焰，超音速淡蓝冲击波弹道划破风雪，前景有一枚弹壳飞出，电影慢动作质感，无文字。
+
+--------------------------------------------------------------------------------
+[可选 C] 第 2、3 幕短剧专属 16:9 横屏剧照（2 张，16:9 横版，建议 1920×1080）
+--------------------------------------------------------------------------------
+注：当前第 2 幕（维多利亚）和第 3 幕（塞拉菲娜）短剧暂复用竖版立绘；补齐后全 3 幕短剧均拥有电影级横屏分镜与底部字幕安全区。
+
+C1. victoria_drama_tent.jpg —— 第 2 幕《战术帐篷内的失控心跳》
+- 即梦画幅比例：16:9 横版
+- 提示词（EN）：
+Widescreen 16:9 cinematic 35mm film still inside a dimly lit military canvas command tent during an arctic snowstorm. Victoria Ashcroft, sharp-featured brunette strategist woman in crisp unbuttoned winter wool officer coat over dark blouse, standing close beside a wooden map table lit by a warm amber desk lamp, looking up slightly from blueprint maps with composed yet subtly vulnerable tension, frost condensation on tent flaps behind, bottom 25% dark clean shadow for subtitles, zero text.
+- 提示词（中文）：
+16:9 横屏 35mm 电影剧照，暴雪夜昏暗的军用帆布指挥帐篷内，维多利亚（深色卷发欧美智性女参谋，敞开笔挺冬季军呢大衣露出深色衬衫）站在暖琥珀台灯照亮的木质战术沙盘桌旁，微微抬眸望向镜头，神色冷静克制却隐约流露出一丝微醺与暧昧张力，身后帐篷门帘结着寒霜，画面底部 25% 保持干净深暗阴影以留出字幕安全区，无文字。
+
+C2. seraphina_drama_bar.jpg —— 第 3 幕《霜雾地堡的深夜交易》
+- 即梦画幅比例：16:9 横版
+- 提示词（EN）：
+Widescreen 16:9 cinematic 35mm noir film still inside a quiet underground bunker lounge at night. Seraphina Kovac, silver-haired Eastern European woman with faint cheek scar in dark fitted turtleneck and winter leather coat draped over shoulders, seated by a frosted bar counter swirling a glass of amber whiskey beside a gleaming knife, cool blue slit window behind vs warm amber neon sign reflection, intriguing eye contact, bottom 25% kept dark for subtitles, zero text.
+- 提示词（中文）：
+16:9 横屏 35mm 黑色电影剧照，深夜安静的地下防空洞酒廊内，塞拉菲娜（银发、脸颊带浅疤的冷艳东欧女特工，身穿黑色贴身高领打底与披肩皮大衣）坐在结霜吧台旁，指尖轻晃琥珀威士忌酒杯、旁放寒光匕首，冷蓝窄窗光与暖琥珀灯光交织，危险而撩人的眼神对视，画面底部 25% 保持深暗阴影以预留字幕区，无文字。
+
+--------------------------------------------------------------------------------
+[可选 D] 真·动态 AI 视频（放在 assets/videos/，如需要面试演示加分再用图生视频生成）
+--------------------------------------------------------------------------------
+1. drama_ep1.mp4  —— 用上面的 elena_drama_safehouse.jpg（16:9 版）进即梦【图生视频】生成 5 秒微动态（眼神抬眸 + 手指轻抚狗牌 + 窗外雪粒子飘落），游戏会自动无缝替换静态分镜播真视频。
+2. ult_elena.mp4  —— 用上面的 elena_skill_cg.jpg（16:9 版）进即梦【图生视频】生成 4 秒高燃爆发（重锤砸地 + 六边形金盾震荡波展开 + 弹道火星四溅）。
+
+================================================================================
+总结：最省事的最小补齐方案 vs 完整满分方案
+================================================================================
+- 【最小补齐（只补 3 张）】：
+  1) claire_portrait.jpg（3:4 必须补，缺了克莱尔立绘）
+  2) elena_drama_safehouse.jpg（重出 16:9 横版，保证 Ep.1 互动短剧电影构图）
+  3) elena_skill_cg.jpg（重出 16:9 横版，保证艾琳娜终结技横幅切入不裁切）
+- 【完整满分（再加 7 张图，共 10 张）】：
+  加上敌军 2 张通用兵种卡（enemy_raider.jpg, enemy_sniper.jpg）
+  + 其余 3 位女角色 16:9 终结技横图（victoria/seraphina/claire_skill_cg.jpg）
+  + 第 2、3 幕短剧 16:9 剧照（victoria_drama_tent.jpg, seraphina_drama_bar.jpg）。
+================================================================================
